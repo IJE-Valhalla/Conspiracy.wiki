@@ -39,6 +39,17 @@ Bilu é capaz de alterar os documentos e se intrometer nos sistemas de seguranç
 # 4.  Controles
 O controle dos personagens é realizado através do teclado, onde só é possível controlar apenas um personagem por vez, sendo necessário alternar entre os personagens.
 
+| Tecla | Ação |
+|:-----:|:----:|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_up.png)|Move o personagem para cima|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_down.png)|Move o personagem para baixo|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_left.png)|Move o personagem para esquerda|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_right.png)|Move o personagem para direita|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_one.png)|Seleciona o personagem ETemer|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_two.png)|Seleciona o personagem E.T. de Varginha|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_three.png)|Seleciona o personagem E.T. Bilu|
+|![Remotos](https://raw.githubusercontent.com/wiki/IJE-Valhalla/Conspiracy/image/key_space.png)|Interação com objetos e inimigos da fase|
+
 # 5.  Inimigos
  Os inimigos são os mesmos em todas as fases, alterando apenas a quantidade em cada uma delas e seus posicionamentos.
  Existem 3 tipos de inimigos, os guardas do ministério, repórteres e as câmeras de segurança do local.
