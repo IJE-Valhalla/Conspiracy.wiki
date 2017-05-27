@@ -22,8 +22,8 @@ As interações ocorrem entre um personagem e um elemento durante o jogo. As int
 * Computadores: Assim como documentos, os computadores podem ser adulterados.
 * Sistema de Segurança: O E.T Bilu as desarma para que os demais E.T.s possam se movimentar por aquele local. 
 ## Condição de derrota:
-Caso um E.T assassine um humano e não termine a fase em 60 segundos.
-Caso algum E.T seja detectado por humanos ou sistema de segurança.
+* Caso um E.T assassine um humano e não termine a fase em 60 segundos.
+* Caso algum E.T seja detectado por humanos ou sistema de segurança.
 ## Condições de vitória: 
 Todos os E.T.s devem passar indetectáveis até a escada, durante esse percurso deve-se alterar todos os documentos presentes.
 
