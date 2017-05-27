@@ -8,7 +8,9 @@ Esta audaciosa missão foi organizada na intenção de provocar o impeachment da
 # 2.  Gameplay
 ## Descrição: 
 O jogo é do gênero puzzle, onde é possível e necessário controlar três personagens com habilidades distintas E.T. Bilu, E.T. de Varginha e E.Temer. Essas habilidades são necessárias para o cumprimento do objetivo principal: alterar dados sobre as contas do governo com o intuito de  incriminar a atual presidenta do país. 
-Cada fase é composta por diversos desafios onde é vital a cooperação entre os personagens, os propósitos essenciais de cada fase é alterar todos os documentos presentes e posicionar todos os personagens na escada.
+Cada fase é composta por diversos desafios onde é vital a cooperação entre os personagens, os propósitos essenciais de cada fase são: 
+* Alterar todos os documentos presentes 
+* Posicionar todos os personagens na escada.
 A medida que o jogador avança nas fases, puzzles de dificuldades maiores são inseridos, além de mais guardas vigias e sistemas de detecção.
 	
 ## Regras:
