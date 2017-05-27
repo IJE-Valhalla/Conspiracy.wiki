@@ -1,6 +1,7 @@
 # 1.  História
 A história da humanidade perpassa por vários mistérios, onde alguns se atrevem a dizer,  que estes acontecimentos vem de alguma origem extraterrestre. 
 Diversas teorias surgem a todo o momento, na tentativa de explicar desde o surgimento de construções magníficas até tomadas de governo.
+
 No Brasil, um certo político apresenta um comportamento estranho, com expressões faciais um tanto quanto aterrorizantes e alguns teóricos da conspiração alegam que este político é um ser extraterrestre, que está infiltrado no sistema político do país por anos.
 Em um certo momento de instabilidade no país, E.Temer, como é chamado por alguns, resolve tomar o poder político do país para si. Para isso, E.Temer contará com a ajuda de seus companheiros de outras galáxias, o E.T. Bilu e o E.T. de Varginha, em uma missão no ministério da fazenda, onde irão alterar documentos que responsabilizam a atual presidenta por atuação de pedaladas fiscais.
 Esta audaciosa missão foi organizada na intenção de provocar o impeachment da presidenta, culminando em E.Temer como o novo presidente do país.
@@ -11,6 +12,7 @@ O jogo é do gênero puzzle, onde é possível e necessário controlar três per
 Cada fase é composta por diversos desafios onde é vital a cooperação entre os personagens, os propósitos essenciais de cada fase são: 
 * Alterar todos os documentos presentes 
 * Posicionar todos os personagens na escada.
+
 A medida que o jogador avança nas fases, puzzles de dificuldades maiores são inseridos, além de mais guardas vigias e sistemas de detecção.
 	
 ## Regras:
