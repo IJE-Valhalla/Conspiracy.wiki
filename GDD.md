@@ -12,9 +12,11 @@ Cada fase é composta por diversos desafios onde é vital a cooperação entre o
 A medida que o jogador avança nas fases, puzzles de dificuldades maiores são inseridos, além de mais guardas vigias e sistemas de detecção.
 	
 ## Regras:
+
 Existem três personagens com habilidades pré-definidas. Todas as fases iniciam com os personagem agrupados em um pequeno espaço. 
 
-## Interações: As interações ocorrem entre um personagem e um elemento durante o jogo. As interações são listadas a seguir:
+## Interações: 
+As interações ocorrem entre um personagem e um elemento durante o jogo. As interações são listadas a seguir:
 * Alavancas: Usadas para abrir portas para permitir a passagem dos ET.s
 * Documentos: São papéis disponíveis por toda a fase que podem ser adulterados.
 * Computadores: Assim como documentos, os computadores podem ser adulterados.
