@@ -13,7 +13,7 @@ Cada fase é composta por diversos desafios onde é vital a cooperação entre o
 * Alterar todos os documentos presentes 
 * Posicionar todos os personagens na escada.
 
-A medida que o jogador avança nas fases, puzzles de dificuldades maiores são inseridos, além de mais guardas vigias e sistemas de detecção.
+A medida que o jogador avança nas fases, puzzles de dificuldades maiores são inseridos, além de mais guardas e sistemas de detecção.
 	
 ## Regras:
 
